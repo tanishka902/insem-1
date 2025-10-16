@@ -1,0 +1,53 @@
+# 1️⃣ Initialize a Git repository
+git init
+
+# 2️⃣ Add files to staging area
+git add .
+
+# 3️⃣ Commit changes with a message
+git commit -m "Initial commit for student portal project"
+
+# 4️⃣ Create a new branch named feature-login
+git branch feature-login
+
+# 5️⃣ Switch to the feature-login branch
+git checkout feature-login
+
+# 6️⃣ Make a small change in app.js (manually edit or use echo)
+echo "// login feature update" >> app.js
+
+# 7️⃣ Add and commit the change in the branch
+git add app.js
+git commit -m "Add login feature changes in app.js"
+
+# 8️⃣ Switch back to the main branch
+git checkout main
+
+# 9️⃣ Change style.css and commit
+echo "/* updated styles */" >> style.css
+git add style.css
+git commit -m "Update style.css for new UI changes"
+
+# 🔟 Merge feature-login branch into main
+git merge feature-login
+
+# 11️⃣ If there is a merge conflict, edit the conflicting files manually
+# Then mark as resolved:
+git add .
+git commit -m "Resolve merge conflict between main and feature-login"
+
+# 12️⃣ Use git diff to view changes
+git diff
+
+# 13️⃣ Undo changes (reset or checkout examples)
+# Soft reset (keeps changes staged)
+git reset --soft HEAD~1
+
+# OR hard reset (removes changes)
+git reset --hard HEAD~1
+
+# OR to undo file changes only:
+git checkout -- filename
+
+# 14️⃣ Tag the latest commit as v1.0
+git tag v1.0
